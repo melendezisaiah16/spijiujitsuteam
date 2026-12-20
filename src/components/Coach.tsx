@@ -19,7 +19,7 @@ const spell = (n: number) => NUMBER_WORDS[n] ?? String(n)
 const LINEAGE = [
   { label: 'Started', value: 'Professor Joseph Cantu' },
   { label: 'Promoted', value: 'Purple belt under Professor Cantu' },
-  { label: 'Now', value: 'Professor Carlos Henriquez' },
+  { label: 'Now', value: 'Brown belt under Professor Carlos Henriquez' },
 ] as const
 
 export function Coach() {
@@ -79,7 +79,7 @@ export function Coach() {
             {/* ", and" rather than a dash: the spelled year is lowercase,
                 so a full stop here would start a sentence with "six". */}
             He came in to try one class in {SITE.instructorSince} and never left, and{' '}
-            {spell(new Date().getFullYear() - SITE.instructorSince)} years later he's a purple belt
+            {spell(new Date().getFullYear() - SITE.instructorSince)} years later he's a brown belt
             with a team of his own, still teaching every class on the schedule himself.
           </p>
           <p className="m-0">

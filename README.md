@@ -968,9 +968,9 @@ The gym logo is at `public/assets/spi-logo.png`.
    another look, though its shape still argues against the Kids card.
 6. Real season results, before the record band can be enabled.
 7. **A gi portrait of Thomas** — see Photography.
-8. **Is "purple belt" still current?** It came from the handoff's
-   verified-data section, but ranks change and it's now only in the
-   lineage block.
+
+Answered 2026-12-20: Thomas is a brown belt, promoted by Professor Carlos
+Henriquez. In the bio line and the lineage block.
 
 Answered 2026-08-01 and now in the code: the live domain
 (`spijiujitsuteam.com`), the Instagram and Facebook profiles, the 21:00
